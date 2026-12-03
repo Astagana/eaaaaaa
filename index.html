@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aku punya surprise 😄</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="bar" id="bar"></div>
+<div class="blackout" id="blackout" aria-hidden="true"></div>
+<audio id="song" src="song.mp3" loop preload="auto"></audio>
+<button id="music" class="music" aria-label="Nyalakan atau matikan lagu" hidden>♪ lagu</button>
+
+<!-- LAMAN KADO -->
+<div id="gift" class="gift">
+  <div class="dots" aria-hidden="true"></div>
+  <h1>Aku punya<br>surprise 😄</h1>
+  <button id="box" class="box" aria-label="Buka kado">
+    <svg viewBox="0 0 200 190" width="230" height="219" aria-hidden="true">
+      <ellipse cx="100" cy="182" rx="74" ry="7" fill="#000" opacity=".12"/>
+      <rect x="28" y="84" width="144" height="94" rx="6" fill="#ff7a8a"/>
+      <rect x="88" y="84" width="24" height="94" fill="#ffe27a"/>
+      <g class="lid">
+        <rect x="20" y="58" width="160" height="32" rx="6" fill="#ff5d73"/>
+        <rect x="88" y="58" width="24" height="32" fill="#ffd34d"/>
+        <path d="M100 58 C70 24 38 34 56 54 C66 62 88 60 100 58Z" fill="#ffd34d"/>
+        <path d="M100 58 C130 24 162 34 144 54 C134 62 112 60 100 58Z" fill="#ffd34d"/>
+        <circle cx="100" cy="56" r="8" fill="#f2b705"/>
+      </g>
+    </svg>
+  </button>
+  <p class="tap">tekan kadonya, Sal</p>
+</div>
+
+<main id="deck">
+  <section class="slide">
+    <p class="small">buat Salma</p>
+    <h2 class="big">Sal, bentar.</h2>
+    <p>Maaf ya, surprise-nya bukan yang kamu kira.<br>Ada yang mau aku omongin. Baca pelan-pelan aja.</p>
+  </section>
+
+  <section class="slide">
+    <p>Aku mau jujur dulu soal satu hal.</p>
+    <h2>Aku masih sayang sama kamu.</h2>
+    <p class="dim">Dan justru itu yang bikin ini susah banget aku tulis. Udah beberapa kali aku hapus, ketik lagi, hapus lagi.</p>
+  </section>
+
+  <section class="slide">
+    <h2>Tapi aku capek.</h2>
+    <p>Bukan capek yang abis tidur langsung ilang.<br>Capek yang nempel. Yang bangun pagi pun masih kerasa.</p>
+  </section>
+
+  <section class="slide">
+    <p class="small">soal kita</p>
+    <h2>Bahasa cinta kita beda jauh, Sal.</h2>
+    <p>Cara kamu nunjukin sayang sama cara aku nunjukin sayang, ketemunya jarang.</p>
+    <p class="dim">Aku sayang, kamu juga mungkin sayang. Tapi kayak ngomong beda bahasa di ruangan yang sama.</p>
+  </section>
+
+  <section class="slide">
+    <p>Aku udah coba, lho.</p>
+    <h2>Aku coba ngerti cara kamu.</h2>
+    <p class="dim">Aku belajar baca kamu, nyesuain diri, nyari jalan tengah.<br>Tapi makin lama aku ngerasa cara aku sendiri gak pernah kebaca.</p>
+  </section>
+
+  <section class="slide">
+    <p>Dan pelan-pelan aku sadar sesuatu.</p>
+    <h2>Aku terlalu sering mikirin perasaan orang lain, sampe lupa sama perasaan aku sendiri.</h2>
+  </section>
+
+  <section class="slide">
+    <p class="small">yang selama ini aku simpen</p>
+    <p>Aku banyak nahan. Banyak diem.<br>Aku pikir itu namanya ngalah, namanya dewasa.</p>
+    <p class="dim">Ternyata aku cuma pelan-pelan ngilangin diri sendiri, dan nggak ada yang sadar. Termasuk aku.</p>
+  </section>
+
+  <section class="slide">
+    <p class="small">Ini masalah kita beberapa hari lalu</p>
+    <h2>Soal temen aku itu.</h2>
+    <p>Dia temen aku tiga tahun. Cewek. Aku ngucapin selamat ke dia, dan kamu cemburu.</p>
+    <p class="dim">Oke. Aku coba paham. Aku coba minta maaf juga.</p>
+  </section>
+
+  <section class="slide">
+    <p>Aku gamau ngungkit tapi...</p>
+    <h2>Kamu post cowok lain di IG.</h2>
+    <p class="dim">Aku liat. Aku diem. Dan di dalem aku kesel banget, Sal.</p>
+  </section>
+
+  <section class="slide">
+    <p>Aku gak bilang kamu salah ngerasa cemburu.<br>Perasaan itu valid, aku ngerti.</p>
+    <h2>Tapi kenapa perasaan kamu didengerin, sedangkan punya aku harus aku telen sendiri?</h2>
+    <p class="dim">Itu yang nyakitin. Bukan postingannya. Rasa gak seimbangnya.</p>
+  </section>
+
+  <section class="slide">
+    <p>Dan itu bukan satu-satunya.</p>
+    <h2>Itu cuma yang paling kelihatan.</h2>
+    <p class="dim">Di belakangnya ada banyak hal kecil yang numpuk. Yang dulu aku anggap sepele, sekarang berat semua.</p>
+  </section>
+
+  <section class="slide">
+    <p>Satu hal yang aku gak mau kamu salah artiin:</p>
+    <h2>Ini bukan karena aku gak sayang.</h2>
+    <p>Justru karena masih sayang, aku gak mau kita saling ngecilin lagi.<br>Aku gak mau kenangan kita yang bagus ketutup sama berantem yang sama terus-terusan.</p>
+  </section>
+
+  <section class="slide">
+    <p class="small">terima kasih ya</p>
+    <p>Buat semua yang udah kamu kasih. Buat tawa yang beneran, buat hari-hari yang aku inget sampe sekarang.</p>
+    <p class="dim">Itu semua nyata buat aku. Gak ada yang aku sesali.</p>
+  </section>
+
+  <section class="slide">
+    <p>Aku juga minta maaf.</p>
+    <h2>Kalau ada yang bikin kamu sakit selama ini, itu gak pernah aku niatin.</h2>
+    <p class="dim">Aku juga manusia yang bisa salah, dan aku tau aku gak sempurna.</p>
+  </section>
+
+  <section class="slide">
+    <p class="small">satu hal lagi</p>
+    <h2>Aku harap kamu ketemu orang yang bahasa cintanya sama kayak kamu.</h2>
+    <p class="dim">Yang bikin kamu ngerasa cukup, tanpa harus cemburu sama apa pun.<br>Kamu pantes dapet itu.</p>
+  </section>
+
+  <section class="slide">
+    <p>Aku juga mau ngelakuin hal yang sama buat diri aku.</p>
+    <h2>Aku mau napas dulu, dan balik jadi aku lagi.</h2>
+    <p class="dim">Bukan buat nyakitin kamu. Buat nyelametin kita berdua dari saling nyakitin.</p>
+  </section>
+
+  <section class="slide">
+    <p>Kamu gak harus jawab sekarang.</p>
+    <p class="dim">Baca lagi kalau perlu. Marah juga boleh, nangis juga boleh.<br>Aku bakal tetep di sini dengerin, apa pun jawabannya.</p>
+    <p class="small">tinggal satu halaman lagi</p>
+  </section>
+
+  <section class="slide last">
+    <h2>Jadi, Sal.<br>Aku pengen kita udahan.</h2>
+    <p class="dim">Pelan-pelan, baik-baik, tanpa saling benci.</p>
+    <div class="reply">
+      <button data-act="yes">Iya, aku ngerti</button>
+      <button data-act="no">Aku nggak mau</button>
+      <button data-act="fix">Kita perbaiki diri masing-masing</button>
+    </div>
+    <p class="answer" id="answer" aria-live="polite"></p>
+    <div class="compose" id="compose" hidden>
+      <textarea id="msg" rows="7" aria-label="Pesan untuk Dias" placeholder="Tulis semuanya di sini. Panjang juga nggak apa-apa."></textarea>
+      <button id="sendWa" class="send">Kirim lewat WhatsApp</button>
+      <p class="note" id="note">Nanti WhatsApp kebuka, kamu tinggal tekan kirim.</p>
+    </div>
+  </section>
+</main>
+
+<nav class="ctl" id="ctl" aria-label="Navigasi slide" hidden>
+  <button id="prev" aria-label="Sebelumnya">←</button>
+  <span id="count">1 / 17</span>
+  <button id="pause" aria-label="Jeda atau lanjut otomatis">❚❚</button>
+  <button id="next" aria-label="Berikutnya">→</button>
+</nav>
+<script src="script.js"></script>
+</body>
+</html>
